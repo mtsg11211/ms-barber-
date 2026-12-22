@@ -1,0 +1,14 @@
+LEGENDARIOS BARBER STUDIO
+Tres estilos. Una sola leyenda.
+
+Para probar localmente: descomprime el ZIP y abre index.html.
+Para publicar: carga el contenido del ZIP en la raíz del repositorio conectado
+a Cloudflare Pages (incluida la carpeta assets completa).
+La web es estática y no necesita instalar dependencias ni compilar código.
+Conserva las rutas y los nombres de las carpetas.
+
+Cada perfil es una página independiente con enlaces de navegación, biografía,
+precios, Instagram y reserva individual en Setmore.
+La portada incluye el logo animado y un botón de pausa. Cada barbero tiene
+cuatro videos con miniaturas. Las fotos originales se conservan en assets.
+El video más largo de Maxi se comprimió para la web sin acortar su duración.
